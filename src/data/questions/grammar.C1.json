@@ -1,0 +1,7 @@
+[
+  { "prompt": "Not only ____ to complete the brief, but she also anticipated the client’s concerns.", "options": ["did she manage", "she managed", "she did manage", "was she managing"], "answerIndex": 0 },
+  { "prompt": "Had it not been for his guidance, the project ____.", "options": ["would fail", "would have failed", "failed", "was failing"], "answerIndex": 1 },
+  { "prompt": "The solution, albeit ____ , proved remarkably effective.", "options": ["impractical", "impracticable", "unpractical", "practice"], "answerIndex": 1 },
+  { "prompt": "No matter how complex the problem is, it must be ____ with clarity.", "options": ["approached", "approach", "approaching", "to approach"], "answerIndex": 0 },
+  { "prompt": "Her analysis was so compelling as to render any objection ____ .", "options": ["moot", "mute", "mood", "muteable"], "answerIndex": 0 }
+]

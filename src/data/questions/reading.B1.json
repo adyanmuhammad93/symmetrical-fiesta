@@ -1,0 +1,12 @@
+{
+  "passage": {
+    "image": "/reading-family.jpg",
+    "text": "After a pilot project, the transit authority released a mobile app that predicts bus arrivals using live GPS data. Early users reported fewer delays because they could plan transfers more effectively. The authority also shared anonymized data with researchers to improve traffic flow models."
+  },
+  "questions": [
+    { "prompt": "What does the app primarily provide?", "options": ["Ticket discounts", "Live arrival times", "Driver profiles", "Route maps only"], "answerIndex": 1 },
+    { "prompt": "Why did users experience fewer delays?", "options": ["More buses were added", "They planned transfers better", "GPS was disabled", "Routes were shorter"], "answerIndex": 1 },
+    { "prompt": "Who received anonymized data?", "options": ["Advertisers", "Researchers", "Drivers", "Tourists"], "answerIndex": 1 }
+  ]
+}
+

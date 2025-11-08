@@ -1,0 +1,88 @@
+"use client";
+import React from "react";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+
+const Pill = () => (
+  <div
+    className="
+      w-full rounded-2xl md:rounded-3xl px-5 md:px-8 py-5 md:py-6
+      bg-[#FFE3BF] border border-black/10
+      dark:bg-neutral-800 dark:border-white/10
+    "
+  >
+    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 md:gap-8">
+      {[
+        { icon: "/icon-grammar.svg", label: "Grammar", time: "3 ~ 15 mins" },
+        { icon: "/icon-reading.svg", label: "Reading", time: "5 ~ 15 mins" },
+        { icon: "/icon-listening.svg", label: "Listening", time: "5 ~ 15 mins" },
+        { icon: "/icon-writing.svg", label: "Writing", time: "5 ~ 15 mins" },
+        { icon: "/icon-speaking.svg", label: "Speaking", time: "5 ~ 15 mins" },
+      ].map((item) => (
+        <div key={item.label} className="flex flex-col items-center text-center">
+          <img src={item.icon} alt="" aria-hidden className="h-[33.56px] w-[33.56px] mb-4" />
+          <div className="text-[14px]/[20px] text-[#20293A] font-medium mb-1 dark:text-neutral-100">
+            {item.label}
+          </div>
+          <div className="text-[14px]/[20px] text-[#20293A] font-bold dark:text-neutral-100">
+            {item.time}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
+export default function StartTestPage() {
+  return (
+    <main
+      className="
+        min-h-screen w-full
+        bg-[#F9F9F9]
+        flex flex-col items-center dark:bg-neutral-950
+      "
+    >
+      <section className="w-full max-w-5xl px-4 md:px-8 py-6 md:py-10 dark:[&>p]:text-neutral-300">
+        <div
+          className="
+            mx-auto max-w-[794px]
+            rounded-[28px] md:rounded-[36px]
+            bg-white
+            ring-1 ring-black/5 dark:bg-neutral-900 dark:ring-white/10
+            p-6 md:p-8
+            flex flex-col gap-6 md:gap-8
+          "
+        >
+          <div className="text-center space-y-3 md:space-y-4 dark:[&>h1]:text-neutral-100 dark:[&>p]:text-gray-300">
+            <h1 className="text-xl md:text-2xl font-bold text-gray-900">Ok, let’s start!</h1>
+            <p className="max-w-2xl mx-auto text-gray-600 text-sm md:text-base">Take note of the following:</p>
+          </div>
+
+          <Pill />
+
+          <ul className="list-disc pl-5 space-y-3 md:space-y-4 text-gray-700 px-[5px] dark:text-gray-300 text-sm md:text-base">
+            <li>The test takes about 20–75 minutes to complete.</li>
+            <li>Once started, you cannot pause or restart a section.</li>
+            <li>Short breaks are allowed between sections.</li>
+            <li>
+              You can only take the test once per email. <span className="font-semibold">No repeats once started.</span>
+            </li>
+            <li>After submitting any response, you can't go back.</li>
+            <li>A stable internet connection is required, progress will not save if disconnected.</li>
+          </ul>
+
+          <div className="flex justify-center">
+            <Link href="/placement-test/grammar/1">
+              <Button variant="primary">Let’s Start</Button>
+            </Link>
+          </div>
+        </div>
+
+        <p className="text-center text-[14px]/[20px] text-[#20293A] mt-4">© EZClass. All rights reserved.</p>
+      </section>
+    </main>
+  );
+}
+
+
+

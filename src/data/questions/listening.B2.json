@@ -1,0 +1,10 @@
+{
+  "audio": "/audio/listening-1.mp3",
+  "transcript": "Preliminary results indicate a correlation between screen time after dusk and reduced sleep quality. However, the sample excludes shift workers, which may bias the findings.",
+  "questions": [
+    { "prompt": "What does the study suggest?", "options": ["No correlation", "A correlation", "Causation", "Improved sleep"], "answerIndex": 1 },
+    { "prompt": "Which group was excluded?", "options": ["Teenagers", "Shift workers", "Students", "Retirees"], "answerIndex": 1 },
+    { "prompt": "Why might the findings be biased?", "options": ["Small sample", "No control", "Group exclusion", "Short duration"], "answerIndex": 2 }
+  ]
+}
+

@@ -1,0 +1,7 @@
+[
+  { "prompt": "If it ____ tomorrow, we will stay at home.", "options": ["rains", "rain", "rained", "is rain"], "answerIndex": 0 },
+  { "prompt": "I have ____ my homework already.", "options": ["do", "did", "done", "doing"], "answerIndex": 2 },
+  { "prompt": "There is too ____ traffic in this city.", "options": ["many", "much", "a lot", "few"], "answerIndex": 1 },
+  { "prompt": "She said she ____ call me later.", "options": ["will", "would", "can", "may"], "answerIndex": 1 },
+  { "prompt": "This is the ____ film I have ever seen.", "options": ["more interesting", "most interesting", "interesting", "interestinger"], "answerIndex": 1 }
+]

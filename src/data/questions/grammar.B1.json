@@ -1,0 +1,7 @@
+[
+  { "prompt": "By the time we arrived, the movie ____.", "options": ["has started", "had started", "started", "was starting"], "answerIndex": 1 },
+  { "prompt": "She suggested ____ to the museum instead.", "options": ["to go", "going", "go", "gone"], "answerIndex": 1 },
+  { "prompt": "If I ____ more time, I would learn Italian.", "options": ["have", "had", "would have", "will have"], "answerIndex": 1 },
+  { "prompt": "This report needs ____ before we submit it.", "options": ["to review", "review", "reviewing", "be reviewed"], "answerIndex": 3 },
+  { "prompt": "He denied ____ the document.", "options": ["to read", "read", "reading", "to have read"], "answerIndex": 2 }
+]

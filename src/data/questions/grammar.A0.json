@@ -1,0 +1,8 @@
+[
+  { "prompt": "I ____ a book.", "options": ["read", "reads", "reading", "to read"], "answerIndex": 0 },
+  { "prompt": "She is ____ school.", "options": ["at", "on", "in", "to"], "answerIndex": 0 },
+  { "prompt": "They ____ happy.", "options": ["am", "is", "are", "be"], "answerIndex": 2 },
+  { "prompt": "This is ____ apple.", "options": ["a", "an", "the", "no word"], "answerIndex": 1 },
+  { "prompt": "We ____ coffee every morning.", "options": ["drink", "drinks", "drinking", "drank"], "answerIndex": 0 }
+]
+

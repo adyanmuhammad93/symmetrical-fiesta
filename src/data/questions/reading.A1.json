@@ -1,0 +1,12 @@
+{
+  "passage": {
+    "image": "/reading-family.jpg",
+    "text": "Emma recently moved to a new city for her job. During the first week, she explored the local markets, tried different cafes, and used the bus to commute. Although the city felt large and busy, she quickly learned the routes and found a quiet park to relax after work."
+  },
+  "questions": [
+    { "prompt": "Why did Emma move to the city?", "options": ["For vacation", "For a job", "To visit family", "For school"], "answerIndex": 1 },
+    { "prompt": "How does Emma travel to work?", "options": ["By car", "On foot", "By bus", "By train"], "answerIndex": 2 },
+    { "prompt": "Where does Emma relax after work?", "options": ["At a museum", "In a quiet park", "At the market", "In her office"], "answerIndex": 1 }
+  ]
+}
+

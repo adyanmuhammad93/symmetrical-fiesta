@@ -1,0 +1,166 @@
+"use client";
+import React from "react";
+import { Button } from "@/components/ui/button";
+import { Clock, X } from "lucide-react";
+import { useParams, useRouter } from "next/navigation";
+
+type Question = {
+  prompt: string;
+  options: string[];
+};
+
+const QUESTIONS: Question[] = [
+  { prompt: "I ____ a book.", options: ["read", "reads", "reading", "to read"] },
+  { prompt: "She is ____ school.", options: ["at", "on", "in", "to"] },
+  { prompt: "They ____ happy.", options: ["am", "is", "are", "be"] },
+  { prompt: "This is ____ apple.", options: ["a", "an", "the", "no word"] },
+  { prompt: "We ____ coffee every morning.", options: ["drink", "drinks", "drinking", "drank"] },
+];
+
+export default function GrammarQuestionPage() {
+  const router = useRouter();
+  const params = useParams<{ q: string }>();
+  const index = Math.max(1, Math.min(QUESTIONS.length, Number(params.q || 1)));
+  const q = QUESTIONS[index - 1];
+
+  const TOTAL_SECONDS = 30;
+  const [secondsLeft, setSecondsLeft] = React.useState(TOTAL_SECONDS);
+  const [selected, setSelected] = React.useState<string | null>(null);
+  const [showExit, setShowExit] = React.useState(false);
+  const [deadline, setDeadline] = React.useState<number>(() => Date.now() + TOTAL_SECONDS * 1000);
+  const [barPercent, setBarPercent] = React.useState(0);
+  const [pausedRemaining, setPausedRemaining] = React.useState<number | null>(null);
+
+  React.useEffect(() => {
+    setSecondsLeft(TOTAL_SECONDS);
+    setSelected(null);
+    setDeadline(Date.now() + TOTAL_SECONDS * 1000);
+    setBarPercent(0);
+    setPausedRemaining(null);
+  }, [index]);
+
+  React.useEffect(() => {
+    if (showExit) return; // pause while dialog is open
+    let raf = 0;
+    const loop = () => {
+      const now = Date.now();
+      const remaining = Math.max(0, deadline - now);
+      const nextSecondsLeft = Math.ceil(remaining / 1000);
+      if (nextSecondsLeft !== secondsLeft) setSecondsLeft(nextSecondsLeft);
+      const pct = ((TOTAL_SECONDS * 1000 - remaining) / (TOTAL_SECONDS * 1000)) * 100;
+      setBarPercent(Math.min(100, Math.max(0, pct)));
+      if (remaining <= 0) {
+        goNext();
+        return;
+      }
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+    return () => cancelAnimationFrame(raf);
+  }, [deadline, showExit, secondsLeft]);
+
+  const goNext = () => {
+    const next = index + 1;
+    if (next <= QUESTIONS.length) router.replace(`/placement-test/grammar/${next}`);
+    else router.replace(`/placement-test`);
+  };
+
+  const mm = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+  const ss = String(secondsLeft % 60).padStart(2, "0");
+
+  return (
+    <main className="min-h-screen w-full bg-[#F9F9F9] flex flex-col items-center">
+      <section className="w-full max-w-5xl px-4 md:px-8 py-14 md:py-20">
+        <div className="mx-auto max-w-[944px] rounded-[28px] md:rounded-[36px] bg-white ring-1 ring-black/5 p-0 overflow-hidden">
+          {/* Header + progress */}
+          <div className="flex items-center justify-between px-6 md:px-8 pt-6">
+            <div className="h-9 w-9 rounded-full bg-[#FFE3BF]" />
+            <button
+              aria-label="Close"
+              className="text-[#8C4A20] p-2"
+              onClick={() => {
+                setPausedRemaining(Math.max(0, deadline - Date.now()));
+                setShowExit(true);
+              }}
+            >
+              <X className="h-6 w-6" />
+            </button>
+          </div>
+          <div className="px-6 md:px-8 pb-2">
+            <div className="h-2 w-full rounded-full bg-[#FDE7CC]">
+              <div className="h-2 rounded-full bg-[#F58A28] transition-[width] ease-linear duration-100" style={{ width: `${barPercent}%` }} />
+            </div>
+          </div>
+
+          {/* Body */}
+          <div className="px-6 md:px-16 py-8 md:py-10">
+            <div className="flex items-center gap-2 text-[#F58A28] text-sm font-medium">
+              <Clock className="h-4 w-4" />
+              <span>
+                {mm}:{ss} Time Left
+              </span>
+            </div>
+
+            <div className="text-center mt-5 md:mt-6">
+              <h1 className="text-2xl md:text-[28px] font-bold text-[#20293A]">
+                Grammar & Vocabulary - Question {index}
+              </h1>
+              <p className="mt-2 text-gray-600">
+                Choose the correct word or phrase to complete the sentence below.
+              </p>
+
+              <p className="mt-6 md:mt-8 text-[22px] md:text-[26px] font-bold text-[#20293A]">{q.prompt}</p>
+            </div>
+
+            <div className="mt-6 md:mt-8 grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+              {q.options.map((opt) => {
+                const isSelected = selected === opt;
+                return (
+                  <button
+                    key={opt}
+                    onClick={() => setSelected(opt)}
+                    className={
+                      `w-full rounded-[14px] border text-[18px] py-4 md:py-5 transition-colors ` +
+                      (isSelected
+                        ? "border-[#F58A28] bg-[#FFF5EC] text-[#20293A]"
+                        : "border-[#E4E7EC] bg-white hover:bg-[#FAFAFA]")
+                    }
+                  >
+                    {opt}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="mt-8 flex justify-center">
+              <Button variant="primary" disabled={!selected} onClick={goNext}>
+                Submit
+              </Button>
+            </div>
+          </div>
+        </div>
+
+        <p className="text-center text-[18px]/[28px] text-[#20293A] mt-[24px]">© EZClass. All rights reserved.</p>
+      </section>
+      {showExit && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center">
+          <div className="absolute inset-0 bg-black/40" onClick={() => setShowExit(false)} />
+          <div className="relative z-10 mx-4 w-full max-w-[560px] rounded-2xl bg-white p-6 md:p-8 shadow-[0_10px_30px_rgba(0,0,0,0.12)] ring-1 ring-black/5">
+            <button aria-label="Close dialog" className="absolute right-3 top-3 text-[#8C4A20] p-1" onClick={() => setShowExit(false)}>
+              <X className="h-5 w-5" />
+            </button>
+            <h2 className="text-center text-xl md:text-2xl font-bold text-[#20293A]">Do you want to exit the test?</h2>
+            <p className="mt-2 text-center text-sm text-gray-600">If you leave now, your progress will not be saved.<br />You can restart the test anytime from the beginning.</p>
+            <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+              <button className="h-12 rounded-full border border-[#F58A28] text-[#F58A28] font-semibold hover:bg-[#FFF5EC]" onClick={() => setShowExit(false)}>Continue Test</button>
+              <button className="h-12 rounded-full bg-[#F58A28] text-white font-bold hover:bg-[#F58A28]/90" onClick={() => router.replace('/placement-test')}>Exit</button>
+            </div>
+          </div>
+        </div>
+      )}
+    </main>
+  );
+}
+
+
+

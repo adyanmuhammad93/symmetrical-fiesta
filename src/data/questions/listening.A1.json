@@ -1,0 +1,10 @@
+{
+  "audio": "/audio/listening-1.mp3",
+  "transcript": "Good morning, this is the weather forecast. Today will be sunny in the morning with light winds, turning cloudy by evening.",
+  "questions": [
+    { "prompt": "What is the forecast for the morning?", "options": ["Rainy", "Sunny", "Snowy", "Stormy"], "answerIndex": 1 },
+    { "prompt": "What will happen by evening?", "options": ["Clear skies", "Cloudy", "Heavy rain", "Snow"], "answerIndex": 1 },
+    { "prompt": "How are the winds described?", "options": ["Strong", "Light", "No wind", "Dangerous"], "answerIndex": 1 }
+  ]
+}
+

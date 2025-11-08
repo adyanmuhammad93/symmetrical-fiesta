@@ -1,0 +1,10 @@
+{
+  "audio": "/audio/listening-1.mp3",
+  "transcript": "Welcome aboard. The train to Riverside departs from Platform 4 at 10:20. Passengers should have tickets ready for inspection.",
+  "questions": [
+    { "prompt": "What time does the train depart?", "options": ["10:20", "10:40", "11:20", "9:50"], "answerIndex": 0 },
+    { "prompt": "Which platform is mentioned?", "options": ["2", "3", "4", "5"], "answerIndex": 2 },
+    { "prompt": "What should passengers prepare?", "options": ["Luggage", "Tickets", "Snacks", "Maps"], "answerIndex": 1 }
+  ]
+}
+

@@ -1,0 +1,10 @@
+{
+  "audio": "/audio/listening-1.mp3",
+  "transcript": "The committee endorsed a phased rollout, contingent upon compliance audits. Critics argue the evaluation metrics overweight short-term throughput at the expense of robustness.",
+  "questions": [
+    { "prompt": "What did the committee endorse?", "options": ["Immediate rollout", "Phased rollout", "Cancellation", "Privatization"], "answerIndex": 1 },
+    { "prompt": "What condition is attached?", "options": ["Budget cuts", "Compliance audits", "Hiring freeze", "Public vote"], "answerIndex": 1 },
+    { "prompt": "What criticism is raised?", "options": ["Too robust", "Too cheap", "Metrics overweight throughput", "No metrics"], "answerIndex": 2 }
+  ]
+}
+

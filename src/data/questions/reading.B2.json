@@ -1,0 +1,12 @@
+{
+  "passage": {
+    "image": "/reading-family.jpg",
+    "text": "A university study compared remote and on‑site team productivity over a year. While overall output was similar, remote teams demonstrated stronger documentation habits and fewer context-switching interruptions. However, spontaneous cross-team collaboration decreased, prompting managers to schedule regular knowledge-sharing sessions."
+  },
+  "questions": [
+    { "prompt": "Which habit improved among remote teams?", "options": ["Arriving earlier", "Documentation", "On‑site meetings", "Hiring"], "answerIndex": 1 },
+    { "prompt": "What negative effect was observed?", "options": ["Lower output", "More interruptions", "Less cross-team collaboration", "Fewer reports"], "answerIndex": 2 },
+    { "prompt": "How did managers respond?", "options": ["Cancelled meetings", "Hired consultants", "Scheduled sharing sessions", "Ended remote work"], "answerIndex": 2 }
+  ]
+}
+

@@ -1,0 +1,12 @@
+{
+  "passage": {
+    "image": "/reading-family.jpg",
+    "text": "The city library launched a weekend program for new readers. Volunteers guide small groups through short stories, discuss vocabulary, and host a book swap table. Attendance grew each week, and the library extended the program to include a monthly author visit."
+  },
+  "questions": [
+    { "prompt": "What is the main purpose of the program?", "options": ["Sell books", "Help new readers", "Teach writing", "Train volunteers"], "answerIndex": 1 },
+    { "prompt": "Which activity happens during the sessions?", "options": ["Writing exams", "Watching movies", "Discussing vocabulary", "Playing games"], "answerIndex": 2 },
+    { "prompt": "Why did the library invite authors?", "options": ["Attendance increased", "Funding decreased", "Rooms were empty", "Books were missing"], "answerIndex": 0 }
+  ]
+}
+

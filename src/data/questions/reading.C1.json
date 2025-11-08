@@ -1,0 +1,12 @@
+{
+  "passage": {
+    "image": "/reading-family.jpg",
+    "text": "Policy analysts caution that metrics-driven governance can distort priorities if targets are pursued without nuance. When agencies optimize for easily measured outcomes, subtler goals—such as long-term resilience or community trust—risk being neglected. Balanced scorecards and independent audits are proposed to mitigate these blind spots."
+  },
+  "questions": [
+    { "prompt": "What risk arises from target fixation?", "options": ["Budget surplus", "Neglect of subtler goals", "Faster audits", "Less transparency"], "answerIndex": 1 },
+    { "prompt": "Which goals are cited as being overlooked?", "options": ["Marketing reach", "Short-term profits", "Resilience and trust", "Hiring speed"], "answerIndex": 2 },
+    { "prompt": "What solution is suggested?", "options": ["Fewer metrics", "Balanced scorecards and audits", "Privatization", "Automated policymaking"], "answerIndex": 1 }
+  ]
+}
+

@@ -1,0 +1,12 @@
+{
+  "passage": {
+    "image": "/reading-family.jpg",
+    "text": "This is my family. We have dinner together every evening. We sit at the table and talk about our day. My mother cooks the food. We are happy."
+  },
+  "questions": [
+    { "prompt": "Who cooks the food?", "options": ["The father", "The mother", "The children", "The grandparents"], "answerIndex": 1 },
+    { "prompt": "When does the family eat dinner together?", "options": ["Every morning", "Every afternoon", "Every evening", "On Sundays only"], "answerIndex": 2 },
+    { "prompt": "What do they do while they eat?", "options": ["Watch television", "Talk about their day", "Play games", "Go to sleep"], "answerIndex": 1 }
+  ]
+}
+

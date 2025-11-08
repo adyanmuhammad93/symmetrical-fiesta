@@ -1,0 +1,10 @@
+{
+  "audio": "/audio/listening-1.mp3",
+  "transcript": "During the conference, workshops will run in parallel with keynote talks. Please check the mobile app for last-minute room changes.",
+  "questions": [
+    { "prompt": "What runs in parallel with keynotes?", "options": ["Lunch", "Exams", "Workshops", "Tours"], "answerIndex": 2 },
+    { "prompt": "Where can attendees find room updates?", "options": ["Website", "Mobile app", "Email", "Flyers"], "answerIndex": 1 },
+    { "prompt": "What kind of changes are mentioned?", "options": ["Speaker fees", "Ticket prices", "Room changes", "Badge colors"], "answerIndex": 2 }
+  ]
+}
+

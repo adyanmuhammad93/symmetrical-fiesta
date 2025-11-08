@@ -1,0 +1,7 @@
+[
+  { "prompt": "Hardly ____ the announcement finished when the crowd started cheering.", "options": ["had", "has", "was", "did"], "answerIndex": 0 },
+  { "prompt": "We should consider ____ the timeline to accommodate testing.", "options": ["extend", "extended", "extending", "to extend"], "answerIndex": 2 },
+  { "prompt": "The proposal, ____ the board approved, still requires revisions.", "options": ["which", "that", "whom", "whose"], "answerIndex": 0 },
+  { "prompt": "No sooner ____ the door than the phone rang.", "options": ["had she closed", "she had closed", "has she closed", "she closes"], "answerIndex": 0 },
+  { "prompt": "He spoke as though he ____ the answer all along.", "options": ["knows", "knew", "had known", "has known"], "answerIndex": 2 }
+]

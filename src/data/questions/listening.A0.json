@@ -1,0 +1,10 @@
+{
+  "audio": "/audio/listening-1.mp3",
+  "transcript": "Hi, I’m Anna. Nice to meet you, Ben. Where are you from? I’m from Spain.",
+  "questions": [
+    { "prompt": "What is the woman’s name?", "options": ["Ben", "Anna", "Spain", "Italy"], "answerIndex": 1 },
+    { "prompt": "Where is Ben from?", "options": ["Spain", "Italy", "France", "Germany"], "answerIndex": 0 },
+    { "prompt": "How do they feel when they meet?", "options": ["Angry", "Bored", "Happy", "Sad"], "answerIndex": 2 }
+  ]
+}
+

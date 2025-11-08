@@ -1,0 +1,8 @@
+[
+  { "prompt": "He ____ to the office by bus.", "options": ["go", "goes", "going", "gone"], "answerIndex": 1 },
+  { "prompt": "There aren’t ____ chairs in the room.", "options": ["some", "much", "any", "a"], "answerIndex": 2 },
+  { "prompt": "I have lived here ____ 2019.", "options": ["since", "for", "from", "at"], "answerIndex": 0 },
+  { "prompt": "Let’s meet ____ Friday afternoon.", "options": ["in", "on", "at", "to"], "answerIndex": 1 },
+  { "prompt": "She is taller ____ her sister.", "options": ["then", "as", "than", "to"], "answerIndex": 2 }
+]
+
